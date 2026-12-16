@@ -1,4 +1,4 @@
-name: Android release (non-root and rooted)
+name: Android release
 on:
   workflow_dispatch:
     inputs:
